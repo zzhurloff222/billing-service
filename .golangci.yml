@@ -1,0 +1,13 @@
+linters:
+  enable:
+    - ineffassign
+    - staticcheck
+    - gocritic
+    - errcheck
+
+linters-settings:
+  gocritic:
+    enabled-tags:
+      - diagnostic
+      - style
+      - performance
